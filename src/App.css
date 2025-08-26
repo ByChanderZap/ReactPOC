@@ -1,0 +1,41 @@
+.App {
+  text-align: left;
+  font-family: Arial, sans-serif;
+}
+
+.App nav {
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.App nav a {
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.App nav a:hover {
+  background-color: #e9ecef;
+}
+
+button {
+  transition: background-color 0.2s;
+}
+
+button:hover:not(:disabled) {
+  opacity: 0.8;
+}
+
+input, select {
+  font-size: 14px;
+}
+
+table {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+th {
+  font-weight: bold;
+  background-color: #f8f9fa !important;
+}
